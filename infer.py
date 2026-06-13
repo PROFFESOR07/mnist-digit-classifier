@@ -39,13 +39,14 @@ def predict_digit_from_mnist(index=None, model_path="mnist_cnn.pth", show_image=
     image, true_label = test_dataset[index]
 
     # Show the image (optional)
-    if show_image:
+    if True:
         plt.imshow(image.squeeze(), cmap="gray")
         plt.title(f"True Label: {true_label}")
         plt.axis("off")
         plt.show(block=False)
         plt.pause(2)   # show for 2 seconds
         plt.close()
+
 
 
     # Prepare for model
